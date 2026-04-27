@@ -1,4 +1,6 @@
-# Welcome to your Expo app 👋
+# BBApp - Travel Documents Manager
+
+BBApp is a smartphone application that serves to contain all travel documents for clients. Each client is identified and has access only to their own directory of travel documents. The agency has simple access to deposit documents related to the client's trip. Administrators have access to all client directories, while employees have access to active directories and can only add new documents.
 
 This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
 
@@ -25,15 +27,12 @@ In the output, you'll find options to open the app in a
 
 You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
 
-## Get a fresh project
+## Features
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+- User authentication with roles (Client, Employee, Admin)
+- Role-based access control
+- Document management for travel documents
+- Secure client-specific directories
 
 ## Learn more
 
